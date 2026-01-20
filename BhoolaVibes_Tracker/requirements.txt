@@ -1,0 +1,27 @@
+# BhoolaVibes Tracker Requirements
+# Core dependencies for the BhoolaVibes Tracker system
+
+# Telegram Bot
+python-telegram-bot>=20.0
+
+# Environment management
+python-dotenv
+
+# Async file operations
+aiofiles
+
+# Data processing and analysis
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Optional Phase 2 dependencies (install as needed)
+# whisper  # For audio transcription
+# pytesseract  # For OCR text extraction
+# opencv-python  # For visual analysis
+# pillow  # For image processing
+# librosa  # For music analysis
+
+# Optional Phase 3 dependencies
+# transformers  # For advanced NLP
+# torch  # For deep learning models
+# scikit-learn  # For machine learning

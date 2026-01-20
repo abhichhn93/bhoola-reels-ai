@@ -1,0 +1,56 @@
+{
+  "session_id": "9665e504",
+  "username": "1d56a939b2d2",
+  "created_at": "2025-07-18T19:18:45.210763",
+  "safety_compliance": {
+    "own_account_only": true,
+    "no_automation": true,
+    "rate_limited": true,
+    "privacy_protected": true,
+    "non_commercial": true
+  },
+  "requests": [
+    {
+      "timestamp": "2025-07-18T19:24:17.766471",
+      "session_id": "ee3a0e5d",
+      "event_type": "safe_request",
+      "details": {
+        "action": "profile_scrape_start",
+        "max_posts": 20,
+        "safety_verified": true
+      }
+    },
+    {
+      "timestamp": "2025-07-18T19:27:12.066328",
+      "session_id": "de408e0c",
+      "event_type": "safe_request",
+      "details": {
+        "action": "profile_scrape_start",
+        "max_posts": 20,
+        "safety_verified": true
+      }
+    },
+    {
+      "timestamp": "2025-07-18T19:59:45.402857",
+      "session_id": "5a0ff791",
+      "event_type": "safe_request",
+      "details": {
+        "action": "profile_scrape_start",
+        "max_posts": 20,
+        "safety_verified": true
+      }
+    },
+    {
+      "timestamp": "2025-07-18T19:59:51.726046",
+      "session_id": "5a0ff791",
+      "event_type": "error",
+      "details": {
+        "action": "scraping_failed",
+        "error": "JSON Query to graphql/query: 401 Unauthorized - \"fail\" status, message \"Please wait a few minutes before you try again.\" when accessing https://www.instagram.com/graphql/query",
+        "safety_measures_active": true
+      }
+    }
+  ],
+  "violations": [],
+  "safety_score": 100
+}

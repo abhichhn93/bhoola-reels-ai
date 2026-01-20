@@ -1,0 +1,65 @@
+# Enhanced BhoolaReelsAI Requirements
+# Core dependencies for the social network humor intelligence system
+
+# Instagram scraping (ChatGPT approved safe approach)
+instaloader>=4.9.0
+requests>=2.26.0
+beautifulsoup4>=4.10.0
+selenium>=4.0.0
+pillow>=8.3.0
+
+# Database and ORM
+sqlite3
+
+# Data analysis and machine learning
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Async programming
+asyncio
+aiohttp>=3.8.0
+
+# Telegram bot
+python-telegram-bot>=20.0
+
+# Text processing and NLP
+textblob>=0.17.1
+nltk>=3.7
+spacy>=3.4.0
+
+# Data validation
+pydantic>=1.10.0
+
+# Configuration management
+pyyaml>=6.0
+python-dotenv>=0.19.0
+
+# Logging and monitoring
+structlog>=22.1.0
+
+# Date and time handling
+python-dateutil>=2.8.0
+
+# HTTP requests
+requests>=2.28.0
+
+# JSON handling
+orjson>=3.8.0
+
+# Optional: for advanced NLP (if needed)
+transformers>=4.20.0
+torch>=1.12.0
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.19.0
+
+# Code quality
+black>=22.0.0
+flake8>=5.0.0
+
+# For existing BhoolaVibes integration
+uvicorn>=0.18.0
+fastapi>=0.85.0
+instagrapi>=1.16.0
